@@ -1,26 +1,22 @@
-# Mohamed Faizal P — Developer Portfolio
+# Mohamed Faizal P — Detailed Developer Portfolio
 
-A responsive, dark-theme developer portfolio built with plain HTML, CSS, and JavaScript. Designed for GitHub Pages.
+Expanded, responsive portfolio built with plain HTML, CSS, and JavaScript. No build tools or paid hosting required.
 
-## Preview locally
-Open `index.html` in your browser. No build tools or dependencies are required.
+## Run locally
+Open `index.html` in a browser.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `YOUR_USERNAME.github.io`.
+## Publish on GitHub Pages
+1. Create a repository named `YOUR_GITHUB_USERNAME.github.io`.
 2. Upload `index.html`, `styles.css`, `script.js`, and the `assets` folder.
-3. In the repository, go to **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Your site will appear at `https://YOUR_USERNAME.github.io/`.
+3. Go to repository **Settings → Pages**.
+4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+5. Open `https://YOUR_GITHUB_USERNAME.github.io/` after deployment completes.
 
 ## Personalize before publishing
-- Replace the generic LinkedIn and GitHub profile links in `index.html` with your actual profile URLs.
-- Add your PDF resume as `assets/Faizal-Resume.pdf` (or update the resume link to match its filename).
-- Review project descriptions, skills, and dates for accuracy.
-- Optionally add a professional photo/avatar or custom favicon.
+- Add your PDF resume to `assets/Faizal-Resume.pdf` to activate the résumé download links.
+- Replace the generic LinkedIn and GitHub links in `index.html` with your actual profile URLs.
+- Review every role and project description for accuracy and adjust any wording you want to make more specific.
+- Project details are based on the information currently available in the conversation and project history. The seven private ChatGPT conversation URLs supplied by the user are not directly readable as public webpages in this workspace; if those chats contain additional unique facts, they can be incorporated from exported/copied content.
 
-## Files
-- `index.html` — portfolio content and structure
-- `styles.css` — responsive styling and visual design
-- `script.js` — mobile menu, current year, and scroll reveal
-- `assets/` — place your resume and optional images here
+## Portfolio sections
+Profile · Technical Expertise · Career Journey · Six Detailed Project Case Studies · Engineering Approach · Leadership & Collaboration · Contact
